@@ -1,0 +1,7 @@
+*.env
+.env
+.en.*
+
+/.vscode
+/node_modules
+./dist
